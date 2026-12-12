@@ -15,7 +15,7 @@
   <header>
     <p><a href="../../index.html">← Travel Log</a></p>
     <h1>アメリカ横断 1994</h1>
-    <p class="meta">1994/7/20（水）〜9/9（金）・出発前の旅程表による</p>
+    <p class="meta">1994/7/20（水）〜9/9（金）・日記と乗車券から分かる実際の行程</p>
     <div class="badges">
       <span class="badge">🇺🇸 一人旅</span>
       <span class="badge">🚌 Greyhound</span>
@@ -28,7 +28,7 @@
     <h2>旅の概要</h2>
     <p>
       大学3年の夏、約7週間をかけてアメリカを一人で巡った旅。ロサンゼルスから出発し、
-      西海岸、北部、東海岸、南部を経て、グランドキャニオンとラスベガスを通り、再びロサンゼルスへ戻った。
+      西海岸から北部・東海岸・南部へ進み、テキサスと南西部を経てグランドキャニオンを訪ね、カリフォルニアから帰国した。
     </p>
     <p>
       飛行機とGreyhoundを使い、スマートフォンもインターネット予約もない時代に、
@@ -49,13 +49,117 @@
   </section>
 
   <section class="card">
-    <h2>主なルート</h2>
+    <h2>主なルート（実際の行程）</h2>
     <div class="timeline">
-      <p><span class="time">7/20〜8/15　西から東へ</span><br>東京 → ロサンゼルス → サンフランシスコ → ソルトレイクシティ → ポートランド → シアトル → イエローストーン → シカゴ → ナイアガラフォールズ → ボストン → ニューヨーク</p>
-      <p><span class="time">8/15〜8/29　東海岸から南部へ</span><br>フィラデルフィア → ワシントンD.C. → アトランタ → ジャクソンビル → マイアミ → キーウェスト → ニューオーリンズ → ヒューストン → オースティン → ダラス</p>
-      <p><span class="time">8/29〜9/9　南西部を経て帰国</span><br>オクラホマシティ → アルバカーキ → サンタフェ → グランドキャニオン → フラッグスタッフ → フェニックス → ラスベガス → ロサンゼルス → サンディエゴ → 東京</p>
+      <p><span class="time">7/20〜8/10　西部から中西部・北東部へ</span><br>ロサンゼルス（サンタモニカ） → サンフランシスコ → リノ → ソルトレイクシティ → ウェスト・イエローストーン → ボーズマン → スポケーン → ポートランド → シアトル → スポケーン → ビリングス → ビスマーク → ファーゴ → ミネアポリス → マディソン → シカゴ → クリーブランド → バッファロー ⇄ ナイアガラフォールズ（米国側・カナダ側） → ボストン</p>
+      <p><span class="time">8/13〜8/28　東海岸から南部・テキサスへ</span><br>ボストン → ニューヨーク → フィラデルフィア → ワシントンD.C. → リッチモンド → アトランタ → ジャクソンビル → マイアミ ⇄ キーウェスト → ジャクソンビル → ニューオーリンズ → ヒューストン → サンアントニオ → エルパソ</p>
+      <p><span class="time">8/29〜9/9　南西部からカリフォルニア、帰国</span><br>エルパソ → フェニックス → フラッグスタッフ ⇄ グランドキャニオン → フェニックス → サンディエゴ → ロサンゼルス（サンタモニカ、ユニバーサル・スタジオ） → 東京</p>
     </div>
-    <p class="meta">上記は出発前の旅程表に記載された経路。日ごとの実績は資料照合を進めながら更新する。</p>
+    <p class="meta">日記ページ下端の都市間メモと日々の記述を軸に再構成。乗車券で確認できた便の出発時刻は下の一覧に記載しています。日付や乗換地が読み取りづらい区間は大きな流れのみ示しています。</p>
+  </section>
+
+  <section class="card">
+    <h2>旅程の概要</h2>
+    <p class="meta">日記に書かれた移動・訪問先を日ごとに整理しています。日付をクリックすると、その日のスキャンと文字起こしを確認できます。乗車券の時刻は下の一覧を参照してください。</p>
+    <table>
+      <thead>
+        <tr><th>日程</th><th>場所</th><th>主な行程</th></tr>
+      </thead>
+      <tbody id="daily-itinerary"></tbody>
+    </table>
+    <script>
+      const dailyItinerary = [
+        [7, 20, "ロサンゼルス到着。入国・荷物の手続きを経てサンタモニカへ"],
+        [7, 21, "ロサンゼルスからサンフランシスコへ移動"],
+        [7, 22, "サンフランシスコ。フィッシャーマンズワーフ、アルカトラズ行きの船を調べる"],
+        [7, 23, "サンフランシスコ。ゴールデンゲートブリッジへ"],
+        [7, 24, "サンフランシスコからリノへ移動"],
+        [7, 25, "リノ滞在。大学などを訪ね、翌朝のバスを待つ"],
+        [7, 26, "リノからソルトレイクシティへ移動"],
+        [7, 27, "ソルトレイクシティからウェスト・イエローストーンへ移動"],
+        [7, 28, "ウェスト・イエローストーン周辺を自転車で回り、ボーズマン方面へ"],
+        [7, 29, "ボーズマン・スポケーンを経てポートランド方面へ"],
+        [7, 30, "ポートランド滞在。ホスト家族とセント・ヘレンズ山へ"],
+        [7, 31, "アペ・ケイブを訪問"],
+        [8, 1, "フォート・バンクーバーを訪問"],
+        [8, 2, "ポートランドからシアトルへ移動"],
+        [8, 3, "シアトル市内。船、スペースニードル、水族館やマーケットなど"],
+        [8, 4, "シアトルからミネアポリスへ長距離移動を開始"],
+        [8, 5, "移動中。日記下端のメモにビリングス、ビスマーク、ファーゴ"],
+        [8, 6, "ミネアポリスからマディソンを経てシカゴへ"],
+        [8, 7, "シカゴ滞在。博物館・水族館などを見学"],
+        [8, 8, "シカゴからクリーブランド方面へ移動"],
+        [8, 9, "バッファロー到着。ナイアガラフォールズ行きを準備"],
+        [8, 10, "ナイアガラフォールズ（米国側・カナダ側）を訪れ、夜にボストンへ"],
+        [8, 11, "ボストン到着、宿を探す"],
+        [8, 12, "ボストン市内を散策"],
+        [8, 13, "ボストンからニューヨークへ移動"],
+        [8, 14, "ニューヨーク。自由の女神・バッテリーパーク周辺"],
+        [8, 15, "ニューヨーク。セントラルパークや美術館など"],
+        [8, 16, "ニューヨークからフィラデルフィアへ移動"],
+        [8, 17, "フィラデルフィアを見学し、ワシントンD.C.へ"],
+        [8, 18, "ワシントンD.C.の博物館などを見学"],
+        [8, 19, "ワシントンD.C.からリッチモンドへ移動"],
+        [8, 20, "リッチモンドからアトランタ方面へ移動"],
+        [8, 21, "アトランタ滞在"],
+        [8, 22, "アトランタからジャクソンビル方面へ移動"],
+        [8, 23, "マイアミからキーウェストへ往復"],
+        [8, 24, "マイアミからジャクソンビルを経てニューオーリンズへ"],
+        [8, 25, "ニューオーリンズ滞在"],
+        [8, 26, "ニューオーリンズ市内を散策"],
+        [8, 27, "ニューオーリンズからヒューストンを経てサンアントニオへ"],
+        [8, 28, "サンアントニオからエルパソへ移動"],
+        [8, 29, "エルパソからフェニックスへ移動"],
+        [8, 30, "フェニックスからフラッグスタッフへ移動"],
+        [8, 31, "フラッグスタッフからグランドキャニオンへ。ブライト・エンジェル・トレイル周辺"],
+        [9, 1, "フラッグスタッフからフェニックスへ戻り、夜にサンディエゴ方面へ"],
+        [9, 2, "サンディエゴ到着、市内を回る"],
+        [9, 3, "サンディエゴ滞在"],
+        [9, 4, "サンディエゴからロサンゼルスへ移動"],
+        [9, 5, "ロサンゼルス。ユニバーサル・スタジオへ"],
+        [9, 6, "ロサンゼルス。ハリウッド周辺を散策"],
+        [9, 7, "ロサンゼルス滞在、帰国の準備"],
+        [9, 8, "ロサンゼルスから空港へ。帰国便に搭乗"],
+        [9, 9, "東京到着（出発前の旅程表による）"]
+      ];
+      const itineraryPlaces = [
+        "L.A. / Santa Monica", "L.A. → San Francisco", "San Francisco", "San Francisco",
+        "San Francisco → Reno", "Reno", "Reno → Salt Lake City", "Salt Lake City → West Yellowstone",
+        "West Yellowstone → Bozeman", "Bozeman → Spokane → Portland", "Portland / Mt. St. Helens",
+        "Portland / Ape Cave", "Vancouver, WA", "Portland → Seattle", "Seattle",
+        "Seattle → Spokane → Billings", "Billings → Bismarck → Fargo",
+        "Fargo → Minneapolis → Madison → Chicago", "Chicago", "Chicago → Cleveland", "Buffalo",
+        "Niagara Falls → Buffalo → Boston", "Boston", "Boston", "Boston → New York", "New York",
+        "New York", "New York → Philadelphia", "Philadelphia → Washington, D.C.", "Washington, D.C.",
+        "Washington, D.C. → Richmond", "Richmond → Atlanta", "Atlanta → Jacksonville",
+        "Jacksonville → Miami", "Miami → Key West → Miami", "Miami → Jacksonville → New Orleans",
+        "New Orleans", "New Orleans", "New Orleans → Houston → San Antonio", "San Antonio → El Paso",
+        "El Paso → Phoenix", "Phoenix → Flagstaff", "Flagstaff → Grand Canyon → Flagstaff",
+        "Flagstaff → Phoenix → San Diego", "San Diego", "San Diego", "San Diego → L.A.",
+        "L.A. / Universal Studios", "L.A. / Hollywood", "L.A.", "L.A. → Tokyo", "Tokyo"
+      ];
+      const itineraryBody = document.getElementById("daily-itinerary");
+      dailyItinerary.forEach(([month, day, summary], index) => {
+        const row = document.createElement("tr");
+        const dateCell = document.createElement("td");
+        const placeCell = document.createElement("td");
+        const summaryCell = document.createElement("td");
+        const date = new Date(Date.UTC(1994, month - 1, day));
+        const label = `${month}/${day}（${"日月火水木金土"[date.getUTCDay()]}）`;
+        if (month === 9 && day === 9) {
+          dateCell.textContent = label;
+        } else {
+          const link = document.createElement("a");
+          link.href = `diary.html#1994${String(month).padStart(2, "0")}${String(day).padStart(2, "0")}`;
+          link.textContent = label;
+          dateCell.append(link);
+        }
+        placeCell.textContent = itineraryPlaces[index];
+        summaryCell.textContent = summary;
+        row.append(dateCell, placeCell, summaryCell);
+        itineraryBody.append(row);
+      });
+    </script>
   </section>
 
   <section class="card">
@@ -76,6 +180,25 @@
   </section>
 
   <section class="card">
+    <h2>旅の日記（1994年7月20日〜9月8日）</h2>
+    <p>日記のスキャンと文字起こしを日付ごとにまとめました。各画像はクリックで拡大できます。</p>
+    <p><a class="button" href="diary.html">日記ページを見る</a></p>
+    <nav class="diary-index" id="diary-date-links" aria-label="日付ごとの日記リンク"></nav>
+    <script>
+      const diaryDateLinks = document.getElementById('diary-date-links');
+      const diaryStart = new Date(Date.UTC(1994, 6, 20));
+      for (let i = 0; i < 51; i++) {
+        const date = new Date(diaryStart); date.setUTCDate(diaryStart.getUTCDate() + i);
+        const anchor = `${date.getUTCFullYear()}${String(date.getUTCMonth()+1).padStart(2,'0')}${String(date.getUTCDate()).padStart(2,'0')}`;
+        const link = document.createElement('a');
+        link.href = `diary.html#${anchor}`;
+        link.textContent = `${date.getUTCMonth()+1}/${date.getUTCDate()}`;
+        diaryDateLinks.append(link);
+      }
+    </script>
+  </section>
+
+  <section class="card">
     <h2>Greyhound の乗車記録</h2>
     <p>
       残っている乗車券は、実際に移動した日付と区間を示す一次資料。旅程表にないサンフランシスコからリノへの移動も確認でき、
@@ -93,19 +216,19 @@
     </div>
     <table>
       <thead>
-        <tr><th>日付</th><th>確認できる区間</th><th>備考</th></tr>
+        <tr><th>日付</th><th>乗車券に記載された区間・出発時刻</th><th>券面の到着予定時刻など</th></tr>
       </thead>
       <tbody>
-        <tr><td>7/21</td><td>ロサンゼルス → サンフランシスコ</td><td>旅の最初の長距離移動</td></tr>
-        <tr><td>7/24</td><td>サンフランシスコ → リノ</td><td>旅程表にはない区間</td></tr>
-        <tr><td>8/2</td><td>ポートランド → シアトル</td><td>西海岸を北上</td></tr>
-        <tr><td>8/4</td><td>シアトル → シカゴ</td><td>ミネアポリス経由</td></tr>
-        <tr><td>8/10</td><td>バッファロー → ボストン</td><td>Ameripass 利用</td></tr>
-        <tr><td>8/13</td><td>ボストン → ニューヨーク</td><td>東海岸へ</td></tr>
-        <tr><td>8/16</td><td>ニューヨーク → フィラデルフィア</td><td>南下開始</td></tr>
-        <tr><td>8/23</td><td>マイアミ → キーウェスト</td><td>日帰りの往復区間の片道</td></tr>
-        <tr><td>8/24</td><td>マイアミ → ニューオーリンズ</td><td>ジャクソンビル経由</td></tr>
-        <tr><td>9/4</td><td>サンディエゴ → ロサンゼルス</td><td>帰国前の移動</td></tr>
+        <tr><td>7/21</td><td>ロサンゼルス → サンフランシスコ　12:01発</td><td>22:15着予定</td></tr>
+        <tr><td>7/24</td><td>サンフランシスコ → リノ　9:15発</td><td>14:20着予定</td></tr>
+        <tr><td>8/2</td><td>ポートランド → シアトル　13:00発</td><td>16:15着予定</td></tr>
+        <tr><td>8/4・8/6</td><td>シアトル → ミネアポリス　8/4 11:30発<br>ミネアポリス → シカゴ　8/6 6:45発</td><td>ミネアポリス 8/5 5:05着予定、シカゴ 8/6 15:25着予定</td></tr>
+        <tr><td>8/10</td><td>バッファロー → ボストン　23:00発</td><td>翌10:30着予定</td></tr>
+        <tr><td>8/13</td><td>ボストン → ニューヨーク　9:30発</td><td>14:40着予定</td></tr>
+        <tr><td>8/16</td><td>ニューヨーク → フィラデルフィア　13:00発</td><td>15:10着予定</td></tr>
+        <tr><td>8/23</td><td>マイアミ → キーウェスト　12:05発</td><td>16:20着予定</td></tr>
+        <tr><td>8/24</td><td>マイアミ → ジャクソンビル　13:30発予定<br>ジャクソンビル → ニューオーリンズ　21:30発予定</td><td>券面の予定時刻。日記にはマイアミ発11:30ごろとの記述もあり、実際の発車時刻は要確認</td></tr>
+        <tr><td>9/4</td><td>サンディエゴ → ロサンゼルス　9:00発</td><td>11:30着予定</td></tr>
       </tbody>
     </table>
 
@@ -121,7 +244,7 @@
       <a class="archive-image-link" href="images/Greyhound_19940824_1330.jpg" target="_blank" rel="noopener"><img src="images/Greyhound_19940824_1330.jpg" alt="1994年8月24日 マイアミからニューオーリンズへのGreyhound乗車券" loading="lazy"></a>
       <a class="archive-image-link" href="images/Greyhound_19940904_0900.jpg" target="_blank" rel="noopener"><img src="images/Greyhound_19940904_0900.jpg" alt="1994年9月4日 サンディエゴからロサンゼルスへのGreyhound乗車券" loading="lazy"></a>
     </div>
-    <p class="meta">各画像はクリックで拡大表示します。</p>
+    <p class="meta">券面の時刻は当時の予定時刻です。各画像をクリックすると乗車券を拡大できます。</p>
   </section>
 
   <section class="card">
