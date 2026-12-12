@@ -270,6 +270,13 @@ th{background:#eaf4f6;text-align:left}
   margin:6px 0;
   font-weight:700;
 }
+.diary-index{display:flex;flex-wrap:wrap;gap:8px}
+.diary-index a{display:inline-block;padding:5px 9px;border:1px solid var(--line);border-radius:9px;background:var(--card)}
+.diary-entry{scroll-margin-top:16px}
+.diary-entry h2{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.diary-entry h2 small{font-size:.78rem;color:var(--muted);font-weight:400}
+.diary-page-scan{display:block;width:100%;max-height:900px;object-fit:contain;object-position:top;background:#f4f4f4;border:1px solid var(--line);border-radius:10px}
+.diary-transcription{white-space:pre-line}
 .note{
   background:#fff9e8;
   border-left:5px solid #f5b84b;
